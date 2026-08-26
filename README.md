@@ -21,8 +21,8 @@ npm run dev
 Frontend: http://localhost:5173
 Backend: http://localhost:5000
 
-## Demo account
-The app creates a demo admin account automatically on server startup if no admin exists:
+##  account
+The app creates a  admin account automatically on server startup if no admin exists:
 
 Email: admin@example.com
 Password: Admin123!
